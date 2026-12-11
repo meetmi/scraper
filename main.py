@@ -79,7 +79,7 @@ else:
         "chromedriver",
     )
 
-FIREBASE_CREDENTIALS = os.path.join(BASE_DIR, "nram.json")
+FIREBASE_CREDENTIALS = os.path.join(BASE_DIR, "nram2.json")
 
 SELENIUM_PROFILE = os.path.join(BASE_DIR, ".selenium_profile")
 
