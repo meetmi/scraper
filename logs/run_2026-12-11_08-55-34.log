@@ -1,0 +1,33 @@
+2026-12-11 08:55:34,837 - INFO - ======================================================================
+2026-12-11 08:55:34,837 - INFO - 🚦 RUN STARTED
+2026-12-11 08:55:34,868 - INFO -    Run ID   : 4287b25e-fafd-474d-9d8f-0a849627efac
+2026-12-11 08:55:34,869 - INFO -    Start    : 2026-12-11 08:55:34
+2026-12-11 08:55:34,869 - INFO -    Log file : C:\Users\DELL\Documents\Scraper\logs\run_2026-12-11_08-55-34.log
+2026-12-11 08:55:34,869 - INFO - ======================================================================
+2026-12-11 08:55:41,114 - INFO - 📋 Loaded 4 enabled target(s) from Firestore.
+2026-12-11 08:55:41,115 - INFO - 🔍 Checking Chrome installation...
+2026-12-11 08:55:41,115 - ERROR - ❌ Could not start Chrome. Scraper cannot continue.
+Traceback (most recent call last):
+  File "C:\Users\DELL\Documents\Scraper\main.py", line 1564, in main
+    driver = create_driver()
+  File "C:\Users\DELL\Documents\Scraper\main.py", line 195, in create_driver
+    check_chrome_installation()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\DELL\Documents\Scraper\main.py", line 164, in check_chrome_installation
+    raise FileNotFoundError(f"Chrome for Testing not found:\n{CHROME_PATH}")
+FileNotFoundError: Chrome for Testing not found:
+C:\Users\DELL\Documents\Scraper\chrome-win64\chrome.exe
+2026-12-11 08:55:41,142 - ERROR - ChromeDriver log should be here: C:\Users\DELL\Documents\Scraper\logs\chromedriver.log
+2026-12-11 08:55:41,145 - INFO - ======================================================================
+2026-12-11 08:55:41,146 - INFO - 🏁 RUN FINISHED
+2026-12-11 08:55:41,147 - INFO -    Run ID     : 4287b25e-fafd-474d-9d8f-0a849627efac
+2026-12-11 08:55:41,147 - INFO -    Start      : 2026-12-11 08:55:34
+2026-12-11 08:55:41,148 - INFO -    End        : 2026-12-11 08:55:41
+2026-12-11 08:55:41,149 - INFO -    Duration   : 0:00:06
+2026-12-11 08:55:41,149 - INFO -    Cars saved : 0
+2026-12-11 08:55:41,150 - INFO -    Cars removed: 0
+2026-12-11 08:55:41,151 - INFO -    Targets ✔  : 0
+2026-12-11 08:55:41,152 - INFO -    Targets ⏭  : 0
+2026-12-11 08:55:41,152 - INFO -    Targets ✗  : 0
+2026-12-11 08:55:41,153 - INFO -    Log file   : C:\Users\DELL\Documents\Scraper\logs\run_2026-12-11_08-55-34.log
+2026-12-11 08:55:41,154 - INFO - ======================================================================
